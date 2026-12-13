@@ -16,6 +16,7 @@ building  beShera, ed-tech platform with AI-based learning suggestions
 - Built REST APIs and schemas for an e-commerce platform: 200 orders/day, 1,000 active merchants/users
 - Integrated Daraz, RedX and SSLCommerz to automate orders, shipping and reconciliation
 - Audited 55 production endpoints; patched IDOR, XSS, SSRF and race conditions
+- Audited 5+ applications with black-box and white-box testing
 
 **Barikoi Technologies**, Junior Software Engineer (Backend) · `2025.01 - 2026.04`
 - Built image delivery pipelines for [ThirdEye360](https://streetview.bmapsbd.com/), a StreetView platform
