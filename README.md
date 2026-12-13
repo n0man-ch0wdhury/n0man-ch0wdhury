@@ -4,7 +4,7 @@ Noman Chowdhury Munna: software engineer. backend, devops, security.
 
 noman@dhaka:~$ cat now.txt
 work      DataCrata, software engineer
-building  SocialPilot, multi-tenant social media automation
+building  beShera, ed-tech platform with AI-based learning suggestions
 ```
 
 [web](https://hellonoman.dev/) · [linkedin](https://linkedin.com/in/n0man-ch0wdhury) · [medium](https://n0man-ch0wdhury.medium.com/) · [youtube](https://www.youtube.com/@0xSUdoers) · [twitter](https://twitter.com/n0man_ch0wdhury) · [facebook](https://facebook.com/NomanChowdhuryMunna) · [codeforces](https://codeforces.com/profile/root_of_hell) · [email](mailto:noman007.cse@gmail.com)
