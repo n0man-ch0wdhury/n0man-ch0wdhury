@@ -58,6 +58,7 @@ cp
 ├── GUB IDPC: champion (2022), 1st runner-up (2024)
 └── CSE Carnival 2024: 2nd runner-up
 ctf
+├── Federal Bonk Investigations (FBI), Bangladesh: former team member
 ├── TryHackMe top 3%
 ├── BUET CSE FEST CTF 2023: 5th
 ├── Flag Hunt 2022: 7th
