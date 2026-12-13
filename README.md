@@ -25,9 +25,11 @@ building  beShera, ed-tech platform with AI-based learning suggestions
 
 | name | what | stack |
 | :--- | :--- | :--- |
-| [socialpilot](https://socialpilot.tech) | social media automation SaaS with AI reply drafting | `fastapi` `celery` `rabbitmq` `nextjs` |
-| news-portal | news platform with hybrid semantic search | `fastapi` `nextjs` `pgvector` |
 | [beshera](https://beshera.com) | ed-tech platform with RAG-based learning suggestions | `fastapi` `nextjs` `langchain` |
+| [socialpilot](https://socialpilot.tech) | social media automation SaaS with AI reply drafting | `fastapi` `celery` `rabbitmq` `nextjs` |
+| [ferrumlm](https://github.com/n0man-ch0wdhury/FerrumLM) | LLM engine from scratch: training, inference, serving | `rust` `wgpu` |
+| [relayirc](https://github.com/n0man-ch0wdhury/RelayIRC) | IRCv3-compatible chat server and terminal client | `rust` `tokio` |
+| news-portal | news platform with hybrid semantic search | `fastapi` `nextjs` `pgvector` |
 | [fk-it-solution](https://fkitsolution.com) | e-commerce and real-time inventory | `fastapi` `react` `postgres` |
 | medtoheal | hospital management SaaS (in progress) | `django` `celery` `nextjs` |
 | [cmc-optimizer](https://ieeexplore.ieee.org/document/11022351/) | metaheuristic process optimization, ICCIT 2024 paper | `python` `pandas` |
@@ -35,7 +37,7 @@ building  beShera, ed-tech platform with AI-based learning suggestions
 ### `~/stack`
 
 ```yaml
-languages: [python, go, java, c++, javascript, sql, bash]
+languages: [python, rust, go, java, c++, javascript, sql, bash]
 backend:   [fastapi, django, spring boot, celery, rabbitmq]
 frontend:  [react, next.js]
 data:      [postgresql, postgis, pgvector, redis, mysql, mongodb, typesense]
