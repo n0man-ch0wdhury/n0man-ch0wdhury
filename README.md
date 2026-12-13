@@ -60,7 +60,9 @@ ctf
 ├── TryHackMe top 3%
 ├── BUET CSE FEST CTF 2023: 5th
 ├── Flag Hunt 2022: 7th
-└── NU Cyber Drill: 9th (2021), 10th (2022)
+├── TechnoNext CTF: 9th
+├── NU Cyber Drill: 9th (2021), 10th (2022)
+└── National Cyber Drill 2026: 15th
 edu
 └── BSc in CSE, Green University of Bangladesh (2020-2024)
 ```
