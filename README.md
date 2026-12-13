@@ -1,38 +1,33 @@
 <div align="center">
 
-# Hi there, I'm Noman Chowdhury Munna 👋 🚀
-### **Software Engineer | Backend | DevOps | Security Researcher**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Noman%20Chowdhury%20Munna&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%7C%20DevOps%20%7C%20Security%20Researcher&descAlignY=62&descSize=19&animation=twinkling" width="100%" alt="Noman Chowdhury Munna: Software Engineer, Backend, DevOps, Security Researcher"/>
 
-📍 **Dhaka, Bangladesh**  
-📧 [noman007.cse@gmail.com](mailto:noman007.cse@gmail.com) | 📱 +880-1763185527 | 🌐 [hellonoman.dev](https://hellonoman.dev/)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=00D2FF&center=true&vCenter=true&width=850&height=55&lines=Welcome%20to%20my%20GitHub%20profile%21%20%F0%9F%91%8B;Building%20scalable%20backend%20systems%20%E2%9A%99%EF%B8%8F;AI%2FML-powered%20solutions%20and%20data%20pipelines%20%F0%9F%A4%96;Finding%20and%20fixing%20vulnerabilities%20%F0%9F%9B%A1%EF%B8%8F;ICPC%20contestant%20and%20CTF%20player%20%F0%9F%8F%86" alt="Typing introduction"/>
 
-[![Website](https://img.shields.io/badge/🌐_Website-181717?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hellonoman.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/n0man-ch0wdhury)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/n0man-ch0wdhury)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@0xSUdoers)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/NomanChowdhuryMunna)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/n0man_ch0wdhury)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://n0man-ch0wdhury.medium.com/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/root_of_hell)
+<p>
+<img src="https://komarev.com/ghpvc/?username=n0man-ch0wdhury&style=for-the-badge&color=7F00FF&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/badge/Focus-Backend%20Engineering-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="Focus: backend engineering"/>
+<img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Language: Python"/>
+<img src="https://img.shields.io/badge/Security-OWASP%20%7C%20VAPT-E0234E?style=for-the-badge&logo=owasp&logoColor=white" alt="Security: OWASP and VAPT"/>
+</p>
 
----
+📍 **Dhaka, Bangladesh** | 📧 [noman007.cse@gmail.com](mailto:noman007.cse@gmail.com) | 📱 +880-1763185527 | 🌐 [hellonoman.dev](https://hellonoman.dev/)
 
-*Results-driven Software Engineer with 2+ years of experience building scalable backend systems and AI/ML-powered solutions. Expertise in FastAPI, Spring Boot, PostgreSQL, Redis, and geospatial/ML pipelines. Delivered secure e-commerce platforms, high-throughput image delivery systems, and optimized data workflows processing millions of records at DataCrata and Barikoi Technologies. Strong problem-solver with competitive programming achievements (ICPC contestant) and cybersecurity CTFs.*
+<img src="./assets/terminal.svg" width="100%" alt="Terminal introduction: Noman Chowdhury Munna, Software Engineer at DataCrata, previously Barikoi Technologies, with a backend, data, DevOps and security stack"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=About%20Me&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="About Me"/>
 
-### ⚡ Quick Overview
-- 🔭 **Currently Working On:** Engineering backend architectures at **DataCrata** and building **SocialPilot** SaaS.
-- 💼 **Former Experience:** Junior Backend Software Engineer at **Barikoi Technologies Ltd.** (Geospatial StreetView ThirdEye360, scraping engines, data pipelines processing 8.7M+ records).
-- 🎓 **Education:** BSc in Computer Science & Engineering from **Green University of Bangladesh** (January 2020 – June 2024).
-- 🏆 **Competitive Programming:** **ICPC Dhaka Regional** contestant ×4 (2021–2024), Codeforces **Specialist** (1422), **1,800+** problems solved.
-- 🛡️ **Cybersecurity:** Top **3%** on TryHackMe, 5th place BUET CSE FEST CTF 2023.
+Results-driven Software Engineer with 2+ years of experience building scalable backend systems and AI/ML-powered solutions. Expertise in FastAPI, Spring Boot, PostgreSQL, Redis, and geospatial/ML pipelines. Delivered secure e-commerce platforms, high-throughput image delivery systems, and optimized data workflows processing millions of records at DataCrata and Barikoi Technologies. Strong problem-solver with competitive programming achievements (ICPC contestant) and cybersecurity CTFs.
 
----
+🎓 **Education:** BSc in Computer Science & Engineering from **Green University of Bangladesh** (January 2020 – June 2024).
 
-### 💼 Professional Experience
+<div align="center">
+<img src="./assets/about.svg" width="100%" alt="Building SocialPilot, Software Engineer at DataCrata, formerly at Barikoi, pipelines over 8.7M+ records, BSc in CSE from Green University of Bangladesh, published at ICCIT 2024, ICPC Dhaka Regional four times, TryHackMe Top 3%"/>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Experience&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Experience"/>
 
 #### **Software Engineer** — *DataCrata*
 `May 2026 – Present` | *Dhaka, Bangladesh*
@@ -47,9 +42,7 @@
 - ⚡ Re-architected a geospatial scraper with **FastAPI**, **Redis**, **Selenium**, and async worker queues, cutting turnaround by **70%**.
 - 📊 Engineered data pipelines processing **8.7M+ records** for model training, and fine-tuned deep-learning and **OCR pipelines** for document extraction and aerial-imagery building detection, boosting precision and inference speed.
 
----
-
-### 🚀 Featured Projects
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Featured%20Projects&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Featured Projects"/>
 
 - 🤖 **[SocialPilot: Multi-Tenant Social Media Automation SaaS](https://socialpilot.tech)** — *FastAPI, Celery, RabbitMQ, PostgreSQL, Next.js*  
   Built and run a live, multi-tenant SaaS automating Facebook, Instagram, and WhatsApp messaging, comments, posts, and ads. Designed an AI reply-drafting pipeline with a human approval queue & pluggable AI adapters (OpenAI, Gemini, Claude). Implemented Meta OAuth 2.0 connect flows and an admin dashboard with token health monitoring and audit logs.
@@ -69,9 +62,22 @@
 - 🔬 **[CMC-Optimizer (Thesis Project)](https://ieeexplore.ieee.org/document/11022351/)** — *Python, SCA & PSO Metaheuristics, Pandas, Matplotlib*  
   Simulation system optimizing industrial Carboxymethyl Cellulose (CMC) production using metaheuristic algorithms (published at ICCIT 2024).
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Tech%20Stack&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Tech Stack"/>
 
-### 🛠️ Tech Stack & Skills
+<div align="center">
+
+<img src="./assets/orbit.svg" width="100%" alt="Backend stack: FastAPI, Django, Spring, Next.js, PostgreSQL, Redis, RabbitMQ, Docker, AWS, LangChain"/>
+<img src="./assets/marquee.svg" width="100%" alt="Scrolling list of technologies"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,go,java,cpp,js,html,css,bash,fastapi,django,spring,rabbitmq,react,nextjs,postgres,redis,mysql,mongodb,aws,gcp,docker,githubactions,nginx,cloudflare,linux,git&theme=dark&perline=13" alt="Technology icons"/>
+
+</div>
+
+<details>
+<summary><b>Full list by category</b></summary>
+<br/>
 
 <div align="center">
 
@@ -85,45 +91,40 @@
 
 </div>
 
----
+</details>
 
-### 🏆 Achievements & Metrics
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Achievements&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Achievements"/>
 
-```
-🏆 Competitive Programming                   🛡️ Cybersecurity (CTF)
- ├─ ICPC Dhaka Regional ×4 (2021–2024)       ├─ 5th Place — BUET CSE FEST CTF 2023
- ├─ Codeforces Specialist (Peak: 1422)        ├─ 7th Place — Flag Hunt 2022
- ├─ CodeChef 2-Star (Peak: 1442)              ├─ 9th Place — NU Cyber Drill 2021
- ├─ 1,800+ Algorithmic Problems Solved        ├─ 10th Place — NU Cyber Drill 2022
- ├─ 140+ Contests Participated                └─ TryHackMe Top 3% Globally
- ├─ GUB IDPC Champion (2022) & 1st Runner-up (2024)
- └─ 2nd Runner-up — CSE Carnival 2024
-```
+<div align="center">
+<img src="./assets/achievements.svg" width="100%" alt="ICPC Dhaka Regional four times (2021-2024); Codeforces Specialist 1422; CodeChef 2-Star 1442; 1,800+ problems and 140+ contests; GUB IDPC Champion 2022 and 1st Runner-up 2024; 2nd Runner-up CSE Carnival 2024; CTF: 5th BUET CSE FEST 2023, 7th Flag Hunt 2022, 9th NU Cyber Drill 2021, 10th NU Cyber Drill 2022; TryHackMe Top 3%"/>
+</div>
 
----
-
-### 📄 Publications & Research
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Publications&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Publications"/>
 
 **Optimizing Carboxymethyl Cellulose (CMC) Production: A Metaheuristic Algorithm Approach**  
 Published in *Proceedings of the 27th International Conference on Computer and Information Technology (ICCIT 2024)*  
 🔗 [IEEE Xplore Publication](https://ieeexplore.ieee.org/document/11022351/)
 
----
-
-### 📊 GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=GitHub%20Dashboard&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="GitHub Dashboard"/>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=n0man-ch0wdhury&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=n0man-ch0wdhury&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/n0man-ch0wdhury">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=n0man-ch0wdhury&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&border_radius=14" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/n0man-ch0wdhury">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=n0man-ch0wdhury&layout=compact&theme=tokyonight&hide_border=true&border_radius=14" alt="Most used languages"/>
+</a>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=n0man-ch0wdhury&theme=tokyonight&hide_border=true&border_radius=14" alt="GitHub contribution streak"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Let%27s%20Connect&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Let's Connect"/>
 
 <div align="center">
-
-### 📫 Let's Connect!
 
 [![Website](https://img.shields.io/badge/Website-181717?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hellonoman.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/n0man-ch0wdhury)
@@ -132,6 +133,13 @@ Published in *Proceedings of the 27th International Conference on Computer and I
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/NomanChowdhuryMunna)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/n0man_ch0wdhury)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://n0man-ch0wdhury.medium.com/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/root_of_hell)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:noman007.cse@gmail.com)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=800&color=36BCF7&center=true&vCenter=true&width=650&height=45&lines=Thanks%20for%20visiting%20my%20profile%21%20%F0%9F%92%99" alt="Thanks for visiting my profile"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:3A47D5,100:00D2FF&height=120&section=footer&animation=twinkling" width="100%" alt="Footer wave"/>
 
 </div>
