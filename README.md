@@ -4,6 +4,7 @@ Noman Chowdhury Munna: software engineer. backend, devops, security.
 
 noman@dhaka:~$ cat now.txt
 work      DataCrata, software engineer
+research  independent security researcher @bugcrowd, @intigriti, @hackerone
 building  beShera, ed-tech platform with AI-based learning suggestions
 ```
 
